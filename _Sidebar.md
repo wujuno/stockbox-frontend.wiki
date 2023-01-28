@@ -6,4 +6,4 @@
 - [Remix](https://remix.run/docs/en/v1)
 
 ## 문제와 해결
-- [Client Component]
+- [window is not defined](https://github.com/wujuno/stockbox-frontend/wiki/%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0#window-is-not-defined)
