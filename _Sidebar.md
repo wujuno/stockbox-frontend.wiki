@@ -3,4 +3,7 @@
 
 ## 학습 내용
 - [히트맵](https://github.com/wujuno/stockbox-frontend/wiki/%ED%9E%88%ED%8A%B8%EB%A7%B5)
-- Remix
+- [Remix](https://remix.run/docs/en/v1)
+
+## 문제와 해결
+- [Client Component]
