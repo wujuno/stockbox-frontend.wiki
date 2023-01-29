@@ -1,4 +1,4 @@
-###### Gitlab을 미러링한 레파지토리입니다. [이곳에서](https://gitlab.com/stockbox) 그룹 레파지토리를 확인하실 수 있습니다.
+###### Gitlab을 미러링한 레파지토리입니다. [**이곳에서**](https://gitlab.com/stockbox) 그룹 레파지토리를 확인하실 수 있습니다.
 
 ### 팀원
 
